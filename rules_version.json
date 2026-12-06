@@ -1,6 +1,6 @@
 {
-  "version": "1.1.12",
-  "updated": "2026-11-25",
+  "version": "1.1.13",
+  "updated": "2026-12-06",
   "files": [
     "ar_fix.txt",
     "ar_html.txt",
@@ -37,6 +37,9 @@
     "hr_fix.txt",
     "hr_html.txt",
     "hr_txt.txt",
+    "ht_fix.txt",
+    "ht_html.txt",
+    "ht_txt.txt",
     "hu_fix.txt",
     "hu_html.txt",
     "hu_txt.txt",
