@@ -1,6 +1,6 @@
 {
-  "version": "1.1.13",
-  "updated": "2026-12-06",
+  "version": "1.1.14",
+  "updated": "2026-12-07",
   "files": [
     "ar_fix.txt",
     "ar_html.txt",
@@ -60,6 +60,9 @@
     "lo_fix.txt",
     "lo_html.txt",
     "lo_txt.txt",
+    "lt_fix.txt",
+    "lt_html.txt",
+    "lt_txt.txt",
     "mn_fix.txt",
     "mn_html.txt",
     "mn_txt.txt",
